@@ -1,0 +1,192 @@
+{
+  "theme_strategy": {
+    "theme_preference": "hybrid",
+    "description": "Premium, modern production-quality e-commerce platform featuring a high-end customer storefront and a dense, functional admin dashboard. The design uses Archetype 5 (Luxury) and Archetype 4 (Swiss & High-Contrast) for a crisp, cinematic, and authoritative feel.",
+    "storefront_vibe": "Cinematic, spacious, immersive, high-contrast. Promotes trust and conversion.",
+    "admin_vibe": "Technical, dense, highly scannable, data-focused. High visibility tactical look."
+  },
+  "typography": {
+    "fonts": {
+      "headings": "Outfit, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter leading-none",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight leading-tight",
+      "h3": "text-xl sm:text-2xl tracking-tight",
+      "h4": "text-lg sm:text-xl",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm",
+      "overline": "text-xs uppercase tracking-[0.2em] font-semibold"
+    },
+    "rules": [
+      "NEVER use generic sans for headings. Use Outfit with tight tracking.",
+      "Vary font weights: Use Light (300) for elegance and Black (900) for impact.",
+      "Hierarchy gap: The jump between a heading and its subheading must not exceed 2 Tailwind steps.",
+      "NEVER center-align paragraphs. Keep them left-aligned for natural reading."
+    ]
+  },
+  "colors": {
+    "archetype": "Luxury & High-Contrast",
+    "light_mode": {
+      "background": "#ffffff",
+      "foreground": "#050505",
+      "primary": "#050505",
+      "primary-foreground": "#ffffff",
+      "secondary": "#f4f4f5",
+      "muted": "#e4e4e7",
+      "border": "#e4e4e7",
+      "accent": "#f4f4f5"
+    },
+    "dark_mode": {
+      "background": "#050505",
+      "foreground": "#ffffff",
+      "primary": "#ffffff",
+      "primary-foreground": "#050505",
+      "secondary": "#18181b",
+      "muted": "#27272a",
+      "border": "#27272a",
+      "accent": "#18181b"
+    },
+    "rules": [
+      "No generic full-screen gradients.",
+      "Always explicitly set text color on hover (e.g., hover:bg-slate-900 hover:text-white).",
+      "Tint neutral greys with a slight blue/orange to make them feel alive.",
+      "Limit the use of the primary color only for CTAs."
+    ]
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "usage": ["Sticky Headers", "Floating Navs", "Toasts", "Modal Overlays"],
+      "light_classes": "backdrop-blur-xl bg-white/70 border border-white/40 shadow-sm",
+      "dark_classes": "backdrop-blur-xl bg-black/60 border border-white/10 shadow-sm"
+    },
+    "surfaces": {
+      "admin_cards": "Flat background, 1px subtle border, no shadow by default. Hover adds slight lift and shadow-lg.",
+      "storefront_cards": "Cardless or sharp edges. Generous padding."
+    },
+    "overlays": "Hero image max overlay opacity: bg-black/30 to bg-black/50 (dark themes) or bg-white/20 to bg-white/40 (light themes). If text needs contrast, use a gradient overlay, not a flat blanket."
+  },
+  "grids_and_layouts": {
+    "spacing": {
+      "philosophy": "Generous Spacing: Use 2-3x more spacing than typical designs. Use p-8, p-12, p-16 for containers.",
+      "rules": "Containers with borders MUST have internal padding (p-6 or p-8) to prevent text collision."
+    },
+    "bento_grid": {
+      "marketing": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12 with wide gap (gap-8 to gap-12). Asymmetrical spans (col-span-8, col-span-4).",
+      "dashboard": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 with tight gap (gap-4 or gap-6). Use h-full to stretch children."
+    },
+    "alignment": [
+      "Optical alignment over geometrical.",
+      "Grid children MUST be direct children of grid containers.",
+      "Mobile-First: Always start with grid-cols-1."
+    ]
+  },
+  "components": {
+    "navigation": "Header must have a background (solid or glassmorphism). NEVER fully transparent. sticky top-0 z-50.",
+    "buttons": "Pill-shaped (rounded-full) or completely sharp (rounded-none). Add interaction animations and explicit focus states.",
+    "inputs": "Use Shadcn customized components. Provide clear focus rings.",
+    "charts": "Use Recharts or Shadcn charts for Admin dashboard stats.",
+    "carousels": "Use Swiper for product galleries and hero banners.",
+    "toasts": "Use Sonner for toast notifications.",
+    "forms": "Never use native <input> or <select>. Use Shadcn Input, Select, Form, Checkbox."
+  },
+  "motion_and_interactions": {
+    "framer_motion": "Use for micro-interactions, page transitions, and staggered lists.",
+    "rules": [
+      "NEVER use transition: all. Target specific properties (e.g., transition-transform transition-opacity).",
+      "Add scale down effects (active:scale-95) for buttons.",
+      "Respect prefers-reduced-motion."
+    ]
+  },
+  "accessibility": {
+    "contrast": "Ensure min 4.5:1 contrast for normal text, 3:1 for large text.",
+    "focus": "Focus states must have HIGHER contrast than default state.",
+    "testing": "All interactive and key informational elements MUST include a `data-testid` attribute (e.g., data-testid='checkout-button')."
+  },
+  "image_urls": {
+    "description": "High-quality Unsplash images for seeding data.",
+    "hero_banners": [
+      {
+        "url": "https://images.unsplash.com/photo-1677358678832-7e5aea3bc42b",
+        "description": "Woman on stairs, urban fashion",
+        "category": "hero_fashion"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1735777192397-547ef596c2dd",
+        "description": "Man walking down street in white coat",
+        "category": "hero_urban"
+      }
+    ],
+    "products": [
+      {
+        "url": "https://images.unsplash.com/photo-1779228900994-5b055597a0ec",
+        "description": "Pure rosehip oil bottle",
+        "category": "beauty"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1761845047498-56827f416735",
+        "description": "Black Yves Saint Laurent bottle",
+        "category": "beauty"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd",
+        "description": "Black and white product bottles",
+        "category": "beauty"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+        "description": "Wireless headphones flatlay",
+        "category": "electronics"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1546435770-a3e426bf472b",
+        "description": "Black wireless headphones on desk",
+        "category": "electronics"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1612266686586-70af879c032d",
+        "description": "Man in red jacket",
+        "category": "apparel"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1735777192155-dec95124a585",
+        "description": "Man in white pants standing",
+        "category": "apparel"
+      }
+    ]
+  },
+  "ecommerce_specific": {
+    "storefront": [
+      "Hero Banner: Immersive, edge-to-edge with glassmorphism nav.",
+      "Product Grid: Large images, clean typography, hover to show secondary image or 'Add to Cart' quick action.",
+      "Product Details: Split layout (sticky product info on right, scrollable gallery on left).",
+      "Checkout (Mock): Clean, distraction-free layout. Step-by-step or accordion style.",
+      "Product Reviews: Bento-style review summary (rating distribution) + masonry layout for reviews."
+    ],
+    "admin_dashboard": [
+      "Sidebar: Dense navigation.",
+      "Stats Cards: High contrast, technical borders.",
+      "Data Tables: Dense Shadcn tables with pagination, status badges (pill-shaped).",
+      "Product Management: Drag & drop image upload area, clear form sections."
+    ]
+  },
+  "universal_agent_guidelines": [
+    "You tend to converge toward generic, 'on distribution' outputs. Make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts. REMOVE `.App { text-align: center; }` from App.css.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition (e.g., transition: all). Add transitions for specific properties.",
+    "Always use modern button styles (pill-shaped or sharp) with interaction animations.",
+    "NEVER use AI assistant Emoji characters (🤖🧠💭💡🔮🎯) for icons. Use Phosphor Icons or Lucide.",
+    "Every interaction needs micro-animations (hover states, transitions).",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures and noise overlays separate good from extraordinary.",
+    "Prioritize using pre-existing components from src/components/ui.",
+    "Use sonner for toasts.",
+    "ALL interactive elements MUST have a data-testid attribute for testing."
+  ],
+  "instructions_to_main_agent": "Read this JSON fully. Build the MERN (React frontend) application using Tailwind CSS. Use the provided image URLs to avoid empty states or placeholders. Implement the storefront pages and admin dashboard as specified. Ensure Lucide or Phosphor icons are used. Provide robust functionality for the required E-commerce features (Cart, Wishlist, mock Checkout, Product CRUD, Admin Stats)."
+}
